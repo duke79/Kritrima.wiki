@@ -1,0 +1,2 @@
+* [Programming with neural nets](http://blog.jacobandreas.net/programming-with-nns.html)
+* [Attention](https://www.google.com/search?q=rnn+attention&rlz=1C1CHBF_enIN808IN808&oq=rnn+attention&aqs=chrome..69i57j0l5.3087j0j7&sourceid=chrome&ie=UTF-8)
