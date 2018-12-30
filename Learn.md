@@ -1,0 +1,6 @@
+[Steps:]((https://qr.ae/TUn7ew))
+1. Basic Descriptive and Inferential Statistics
+2. Data Exploration / Cleaning / Preparation
+3. Introduction to Machine Learning
+4. Advanced Machine Learning
+5. Gain Experience. Work On Real Projects
