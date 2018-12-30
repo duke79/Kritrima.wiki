@@ -5,3 +5,4 @@
 4. [Advanced Machine Learning](https://www.coursera.org/learn/machine-learning)
 5. Gain Experience. Work On Real Projects
 6. [Go beyond](https://openai.com/research/)
+  * [DOTA 2](https://openai.com/five/)
