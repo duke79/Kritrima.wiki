@@ -10,3 +10,4 @@
    * [Problems](https://github.com/openai/requests-for-research)
 
 [-courses-](https://www.quora.com/Which-are-the-best-online-courses-for-Machine-learning)
+* [Topics](https://www.coursera.org/learn/machine-learning)
