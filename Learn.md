@@ -8,3 +8,5 @@
 6. [Go beyond](https://openai.com/research/)  
    * [DOTA 2](https://openai.com/five/)
    * [Problems](https://github.com/openai/requests-for-research)
+
+[-courses-](https://www.quora.com/Which-are-the-best-online-courses-for-Machine-learning)
