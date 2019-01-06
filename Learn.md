@@ -11,3 +11,4 @@
 
 [-courses-](https://www.quora.com/Which-are-the-best-online-courses-for-Machine-learning)
 * [Topics](https://www.coursera.org/learn/machine-learning)
+  * [Statistical Analysis and Data Modelling](https://www.ics.ie/news/view/1517)
